@@ -7,17 +7,23 @@
 - Added scavenger backstories
 - Added white lizards
 - Scavengers get a mood penalty for tamed artificers, and may try to kill wild or tamed artificers
-
-15.0 - ?/??/????
 - Added immature and leafless graphics for all existing plants 
 - Added slugcat apparel support
+- Added spears (multi-use) & explosive spears (single-use)
+- Added proper texture for batfly skeletons
+- Added blue lizards
+- Overhaul existing lizards
 
-14.0 - 4/??/????
-/ Added outskirts biome
-/ Added spears (multi-use) & explosive spears (single-use)
-/ Added proper texture for batfly skeletons
-/ Added blue lizards
-/ Overhaul existing lizards
+14.0 - 12/??/2026
+- Added outskirts biome
+- Properly updated the LoadFolders.xml to use the 1.7 folders
+With 1.7 in stable now, this update marks where I'll no longer be updating the 1.6 version of this mod
+
+13.6 - 10/13/2026
+- Ported over the 1.6 patches to 1.7, forgot to do that
+
+13.5 - 10/12/2026
+- Updated to 1.7
 
 13.4 - 8/29/2026
 - Fixed an issue in 1.5 and 1.4 where slugcats had missing textures
